@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-05e5c02cd8.syrtx888.cn/sitemap.xml
